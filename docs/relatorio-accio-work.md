@@ -13,7 +13,7 @@ O Accio Work é um **enterprise AI agent orchestrator** lançado globalmente em 
 
 Proposta de valor central: **"zero-deployment taskforce"** — empresas descrevem um objetivo em linguagem natural e o sistema monta dinamicamente um time de agentes especializados que executam ponta-a-ponta, sem necessidade de código.
 
-**Claim de destaque:** monta uma loja online funcional em 30 minutos (análise de mercado + seleção de produtos + design + listagem).
+**Claim de destaque:** monta uma loja online funcional em 30 minutos (análise de mercado + seleçêo de produtos + design + listagem).
 
 ---
 
@@ -34,28 +34,28 @@ Proposta de valor central: **"zero-deployment taskforce"** — empresas descreve
 
 1. **Define Objective** — usuário descreve a meta em linguagem natural
 2. **Agent Assembly** — orquestrador identifica as skills necessárias e monta o squad
-3. **Controlled Execution** — execução em sandbox com portões de autorização explícita para ações de alto impacto (financeiras, publicação, contratos)
+3. **Controlled Execution** — execuçêo em sandbox com portões de autorizaçêo explícita para ações de alto impacto (financeiras, publicaçêo, contratos)
 
-### 3.2 Composição do squad
+### 3.2 Composiçêo do squad
 
 Agentes especializados que trabalham **em paralelo**:
 
 - **Analistas** — pesquisa de mercado, análise competitiva, tendências de consumo
-- **Criadores** — design de loja, criação de listagens, conteúdo de marketing
-- **Negociadores** — execução de RFQs multi-turno com fornecedores
-- **Logística** — supervisão de envio, monitoramento de estoque
-- **Compliance** — documentação fiscal (VAT, tax refund, customs) em 100+ mercados
-- **Financeiro** — aprovações de pagamento, conciliação
+- **Criadores** — design de loja, criaçêo de listagens, conteúdo de marketing
+- **Negociadores** — execuçêo de RFQs multi-turno com fornecedores
+- **Logística** — supervisêo de envio, monitoramento de estoque
+- **Compliance** — documentaçêo fiscal (VAT, tax refund, customs) em 100+ mercados
+- **Financeiro** — aprovações de pagamento, conciliaçêo
 
 ### 3.3 Grounding de dados (diferencial competitivo)
 
-O Accio Work **não** se baseia apenas em conhecimento geral do LLM. Puxa dados em tempo real de:
+O Accio Work **nêo** se baseia apenas em conhecimento geral do LLM. Puxa dados em tempo real de:
 - Catálogo de fornecedores da Alibaba (o maior B2B do mundo)
 - Histórico de transações reais entre compradores e vendedores
 - Tendências de consumo nas plataformas e-commerce do grupo
 - Dados de trade global e mercados
 
-Isso é o que os competidores genéricos (Manus, Lindy) **não** têm — e é a razão principal do fosso competitivo do Accio Work.
+Isso é o que os competidores genéricos (Manus, Lindy) **nêo** têm — e é a razêo principal do fosso competitivo do Accio Work.
 
 ### 3.4 Skills reutilizáveis
 
@@ -68,42 +68,42 @@ Essa mecânica transforma usuários avançados em criadores de valor para a plat
 
 ### 3.5 Segurança
 
-- **Sandbox por execução** — cada sessão roda em ambiente isolado
+- **Sandbox por execuçêo** — cada sessêo roda em ambiente isolado
 - **Permissões granulares** — controle fino sobre o que cada agente pode acessar
 - **Human-in-the-Loop obrigatório** para ações sensíveis: transações financeiras, processamento de pagamentos, assinaturas de contrato
-- **Soberania de dados** — opção de execução local-first (ver §4)
+- **Soberania de dados** — opçêo de execuçêo local-first (ver §4)
 
 ---
 
-## 4. Distribuição e forma
+## 4. Distribuiçêo e forma
 
 | Forma | Detalhe |
 |---|---|
-| **Desktop local-first** | App macOS v0.4.6 beta (mar/2026). Local-first sugere execução e dados no device, sem dependência cloud |
+| **Desktop local-first** | App macOS v0.4.6 beta (mar/2026). Local-first sugere execuçêo e dados no device, sem dependência cloud |
 | **Mobile** | iOS (App Store) e Android (Google Play) |
 | **Web** | accio.com (experiência principal) e accio.works (landing enterprise) |
-| **Canais operacionais** | WhatsApp e Telegram — saída do agente não fica presa na UI |
+| **Canais operacionais** | WhatsApp e Telegram — saída do agente nêo fica presa na UI |
 
-O fato de haver um cliente desktop local-first sinaliza preocupação com soberania de dados para enterprise — dado sensível não sai da máquina.
+O fato de haver um cliente desktop local-first sinaliza preocupaçêo com soberania de dados para enterprise — dado sensível nêo sai da máquina.
 
 ---
 
 ## 5. Integrações conhecidas
 
-- **Mensageria:** WhatsApp, Telegram (customer engagement + notificação)
+- **Mensageria:** WhatsApp, Telegram (customer engagement + notificaçêo)
 - **Dados:** ecossistema Alibaba (B2B supplier network + trade data)
 - **Compliance:** 100+ jurisdições para VAT/customs
-- **E-mail:** inferido (negociação multi-turno com fornecedores)
+- **E-mail:** inferido (negociaçêo multi-turno com fornecedores)
 
-Não há evidência pública de SDK/API aberto para terceiros (ainda).
+Nêo há evidência pública de SDK/API aberto para terceiros (ainda).
 
 ---
 
 ## 6. Casos de uso documentados
 
-1. **Montagem de loja online em 30 min** — análise de mercado → seleção de produtos → design → listagem
-2. **Sourcing completo** — RFQ automatizado + negociação multi-turno + escolha de fornecedor
-3. **Compliance internacional** — automação de VAT filing, tax refund e customs clearance
+1. **Montagem de loja online em 30 min** — análise de mercado → seleçêo de produtos → design → listagem
+2. **Sourcing completo** — RFQ automatizado + negociaçêo multi-turno + escolha de fornecedor
+3. **Compliance internacional** — automaçêo de VAT filing, tax refund e customs clearance
 4. **Marketing automation** — campanhas executadas via WhatsApp/Telegram
 5. **Monitoramento de estoque e logística** em background
 
@@ -113,21 +113,21 @@ Não há evidência pública de SDK/API aberto para terceiros (ainda).
 
 ### 7.1 O que replicar
 
-- **Goal → Squad dinâmico:** padrão central, replicável com LangGraph
-- **HITL com portões por categoria de ação:** essencial para confiança
+- **Goal → Squad dinâmico:** padrêo central, replicável com LangGraph
+- **HITL com portões por categoria de açêo:** essencial para confiança
 - **Skills reutilizáveis:** vira marketplace/efeito de rede em fase 2
 - **Paralelismo visível:** timeline com agentes trabalhando ao mesmo tempo é a UX diferenciada
 - **Canais operacionais** (WhatsApp): no BR é ainda mais crítico que no mercado asiático
 
-### 7.2 O que NÃO dá para replicar
+### 7.2 O que NêO dá para replicar
 
-- **Dados do Alibaba:** não temos. Nosso grounding precisa vir de APIs públicas BR (ML, Shopee, Receita Federal, etc.)
+- **Dados do Alibaba:** nêo temos. Nosso grounding precisa vir de APIs públicas BR (ML, Shopee, Receita Federal, etc.)
 - **Escala de 10M MAU** de saída: começamos do zero
 
 ### 7.3 Onde podemos ganhar
 
-- **Localização profunda:** NF-e, PIX, Nubank/Asaas, Correios/Melhor Envio, marketplaces BR, idioma, suporte
-- **UX em português** sem tradução literal
+- **Localizaçêo profunda:** NF-e, PIX, Nubank/Asaas, Correios/Melhor Envio, marketplaces BR, idioma, suporte
+- **UX em português** sem traduçêo literal
 - **Preço em reais** e planos adequados ao caixa de PME BR
 - **Compliance fiscal BR** (mais complexo que VAT europeu — vira vantagem quando dominado)
 

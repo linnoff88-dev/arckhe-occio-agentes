@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Occio Agentes — squad de IA para PMEs brasileiras</title>
-<meta name="description" content="Occio Agentes: plataforma de orquestração de agentes de IA para pequenas e médias empresas brasileiras, inspirada no Accio Work. Guia de leitura do planejamento — status, arquitetura e roadmap.">
+<meta name="description" content="Occio Agentes: plataforma de orquestraçêo de agentes de IA para pequenas e médias empresas brasileiras, inspirada no Accio Work. Guia de leitura do planejamento — status, arquitetura e roadmap.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -119,7 +119,7 @@
     <div>
       <span class="status"><span class="dot"></span> Fase de planejamento — sem código de produto ainda</span>
       <h1>Um <span class="amb">squad de agentes de IA</span> pra fazer acontecer o negócio</h1>
-      <p class="lead">Você descreve o objetivo em linguagem natural — o sistema monta um time de agentes especializados que executam em paralelo, com aprovação humana nas etapas sensíveis. Inspirado no Accio Work, pensado para a PME brasileira.</p>
+      <p class="lead">Você descreve o objetivo em linguagem natural — o sistema monta um time de agentes especializados que executam em paralelo, com aprovaçêo humana nas etapas sensíveis. Inspirado no Accio Work, pensado para a PME brasileira.</p>
       <div class="cta">
         <a class="btn" href="#guia">Ler o planejamento</a>
         <a class="btn ghost" href="https://github.com/inematds/occio-agentes" target="_blank" rel="noopener">Ver no GitHub</a>
@@ -132,10 +132,10 @@
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Idealize. Planeje. Aprove. Acontece.</h2>
-  <p class="sub">O Occio Agentes é hoje um <strong>projeto de planejamento</strong>: a documentação neste repositório define o problema, a arquitetura de referência e o caminho de MVP recomendado para uma plataforma de orquestração de agentes de IA voltada a pequenas e médias empresas do Brasil.</p>
+  <p class="sub">O Occio Agentes é hoje um <strong>projeto de planejamento</strong>: a documentaçêo neste repositório define o problema, a arquitetura de referência e o caminho de MVP recomendado para uma plataforma de orquestraçêo de agentes de IA voltada a pequenas e médias empresas do Brasil.</p>
   <div class="grid g3">
     <div class="card"><h3>🎯 Goal-to-squad</h3><p>O usuário descreve um objetivo de negócio ("vender essa caneca no Mercado Livre e Shopee") e um planner monta dinamicamente o time de agentes certo para executar.</p></div>
-    <div class="card"><h3>🤝 Aprovação humana</h3><p>Os agentes trabalham em paralelo dentro de um sandbox, mas pedem aprovação humana antes de qualquer ação sensível — publicar, responder, emitir nota fiscal.</p></div>
+    <div class="card"><h3>🤝 Aprovaçêo humana</h3><p>Os agentes trabalham em paralelo dentro de um sandbox, mas pedem aprovaçêo humana antes de qualquer açêo sensível — publicar, responder, emitir nota fiscal.</p></div>
     <div class="card"><h3>🇧🇷 Fosso local</h3><p>Grounding em APIs brasileiras — Mercado Livre, Shopee, Focus NFe, Melhor Envio, Asaas — e WhatsApp como canal principal, em vez de replicar o produto Alibaba 1:1.</p></div>
   </div>
 </div></section>
@@ -151,7 +151,7 @@
     <span>Planner monta o squad</span><span class="arr">→</span>
     <span>Workers + Sandbox (E2B)</span><span class="arr">→</span>
     <span>Integrações WA/ML/NFe</span><span class="arr">→</span>
-    <span>Aprovação humana</span>
+    <span>Aprovaçêo humana</span>
   </div>
   <p class="sub" style="margin-top:1.4em">Dados: Postgres + pgvector + Redis + S3. LLM: Claude Sonnet (raciocínio) / Haiku (triagem). Observabilidade: Langfuse + Sentry. Detalhe completo em <a href="https://github.com/inematds/occio-agentes/blob/main/docs/arquitetura.md" target="_blank" rel="noopener">docs/arquitetura.md</a>.</p>
 </div></section>
@@ -159,9 +159,9 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Status &amp; stack alvo</span>
   <h2>O que existe hoje neste repositório</h2>
-  <p class="sub">Não há aplicação rodável ainda — o repositório contém a análise que fundamenta a decisão de escopo do MVP. A stack abaixo é o alvo planejado, não algo já implementado.</p>
+  <p class="sub">Nêo há aplicaçêo rodável ainda — o repositório contém a análise que fundamenta a decisêo de escopo do MVP. A stack abaixo é o alvo planejado, nêo algo já implementado.</p>
   <div class="grid g3">
-    <div class="card"><h3>📄 Documentação</h3><p>7 documentos em <code>docs/</code>: relatório do Accio Work, opções de MVP, recomendação, arquitetura, plano de ação, riscos e stack — todos em Markdown, sem dependências.</p></div>
+    <div class="card"><h3>📄 Documentaçêo</h3><p>7 documentos em <code>docs/</code>: relatório do Accio Work, opções de MVP, recomendaçêo, arquitetura, plano de açêo, riscos e stack — todos em Markdown, sem dependências.</p></div>
     <div class="card"><h3>🧱 Stack alvo</h3><p>Next.js 15 + React 19 + Tailwind/shadcn no front; FastAPI + LangGraph no orquestrador; Postgres/pgvector/Redis/S3 como dados. Nada disso está inicializado ainda.</p></div>
     <div class="card"><h3>🚧 Próximo marco</h3><p>Confirmar a rota de MVP (D → C), inicializar o monorepo e escrever o primeiro grafo LangGraph com um planner + 3 agentes genéricos.</p></div>
   </div>
@@ -170,11 +170,11 @@
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de leitura · passo a passo</span>
   <h2>Como navegar o planejamento</h2>
-  <p class="sub">Como ainda não há app pra instalar ou rodar, o "uso" deste repositório é a leitura ordenada da documentação — na sequência abaixo ela conta a história completa: do porquê ao como.</p>
+  <p class="sub">Como ainda nêo há app pra instalar ou rodar, o "uso" deste repositório é a leitura ordenada da documentaçêo — na sequência abaixo ela conta a história completa: do porquê ao como.</p>
 
   <div class="step"><div class="b">1</div><div>
-    <h3>Entenda a inspiração</h3>
-    <p>Leia a análise do produto que inspirou o projeto — o que ele faz, métricas de tração, e quais conceitos fazem sentido adaptar para o Brasil.</p>
+    <h3>Entenda a inspiraçêo</h3>
+    <p>Leia a análise do produto que inspirou o projeto — o que ele faz, métricas de traçêo, e quais conceitos fazem sentido adaptar para o Brasil.</p>
 <pre><span class="c"># no repo clonado</span>
 <span class="k">cat</span> docs/relatorio-accio-work.md</pre>
   </div></div>
@@ -182,27 +182,27 @@
   <div class="step"><div class="b">2</div><div>
     <h3>Compare as opções de MVP</h3>
     <p>Quatro recortes de escopo foram avaliados (A a D), do clone fiel de sourcing B2B até uma camada só de UX/chat com squad simulado.</p>
-<pre><span class="c"># comparação completa das 4 opções</span>
+<pre><span class="c"># comparaçêo completa das 4 opções</span>
 <span class="k">cat</span> docs/opcoes-mvp.md</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
-    <h3>Veja a recomendação e a justificativa</h3>
+    <h3>Veja a recomendaçêo e a justificativa</h3>
     <p>A rota recomendada é <strong>D → C</strong>: começar só pela camada de UX/chat com squad simulado (baixo esforço, valida a experiência), depois evoluir para o vertical de e-commerce BR com integrações reais.</p>
-<pre><span class="c"># por que D → C, e não as outras 3</span>
+<pre><span class="c"># por que D → C, e nêo as outras 3</span>
 <span class="k">cat</span> docs/recomendacao.md</pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Estude a arquitetura de referência</h3>
-    <p>Front, gateway, orquestrador LangGraph, workers, sandbox e integrações — a planta técnica que guia a implementação quando ela começar.</p>
+    <p>Front, gateway, orquestrador LangGraph, workers, sandbox e integrações — a planta técnica que guia a implementaçêo quando ela começar.</p>
 <pre><span class="c"># diagrama + detalhamento por camada</span>
 <span class="k">cat</span> docs/arquitetura.md</pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
-    <h3>Confira o plano de ação e os riscos</h3>
-    <p>Plano faseado (Fase 0 a 3, semana a semana) com checklist de tasks, e a matriz de riscos com mitigação para cada um — custo de LLM, WhatsApp oficial, mudança de API dos marketplaces, HITL virando gargalo.</p>
+    <h3>Confira o plano de açêo e os riscos</h3>
+    <p>Plano faseado (Fase 0 a 3, semana a semana) com checklist de tasks, e a matriz de riscos com mitigaçêo para cada um — custo de LLM, WhatsApp oficial, mudança de API dos marketplaces, HITL virando gargalo.</p>
 <pre><span class="c"># plano com tasks</span>
 <span class="k">cat</span> docs/plano-acao.md
 <span class="c"># matriz de riscos</span>
@@ -211,7 +211,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Veja a stack técnica recomendada</h3>
-    <p>Detalhamento de cada peça da stack alvo — front, backend, orquestração, dados, observabilidade — e por que cada escolha foi feita.</p>
+    <p>Detalhamento de cada peça da stack alvo — front, backend, orquestraçêo, dados, observabilidade — e por que cada escolha foi feita.</p>
 <pre><span class="c"># stack peça a peça</span>
 <span class="k">cat</span> docs/stack.md</pre>
   </div></div>
@@ -220,9 +220,9 @@
 <section id="opcoes"><div class="wrap">
   <span class="chip">Opções de MVP avaliadas</span>
   <h2>4 recortes de escopo, 1 rota recomendada</h2>
-  <p class="sub">Resumo de <code>docs/opcoes-mvp.md</code>. A recomendação combina D (validar rápido) com C (vertical de maior valor).</p>
+  <p class="sub">Resumo de <code>docs/opcoes-mvp.md</code>. A recomendaçêo combina D (validar rápido) com C (vertical de maior valor).</p>
   <table class="cmp">
-    <thead><tr><th>#</th><th>Opção</th><th>Resumo</th><th>Esforço MVP</th></tr></thead>
+    <thead><tr><th>#</th><th>Opçêo</th><th>Resumo</th><th>Esforço MVP</th></tr></thead>
     <tbody>
       <tr><td>A</td><td>Clone fiel B2B sourcing</td><td>Importador BR encontra fornecedor e negocia</td><td>Alto (3–5 meses)</td></tr>
       <tr><td>B</td><td>Plataforma multi-agente genérica</td><td>Framework horizontal tipo Manus/Lindy</td><td>Médio (2–3 meses)</td></tr>
@@ -236,16 +236,16 @@
   <span class="chip">Roadmap</span>
   <h2>Plano faseado</h2>
   <p class="sub">Detalhe completo com checklist de tasks em <a href="https://github.com/inematds/occio-agentes/blob/main/docs/plano-acao.md" target="_blank" rel="noopener">docs/plano-acao.md</a>.</p>
-  <div class="phase"><div class="tag">Fase 0</div><div class="d"><strong>Fundação (semana 1)</strong><span>Monorepo, CI, Supabase, observabilidade.</span></div></div>
-  <div class="phase"><div class="tag">Fase 1</div><div class="d"><strong>UX + orquestrador genérico (semanas 2–4)</strong><span>Opção D: UI de chat/timeline com squad simulado.</span></div></div>
-  <div class="phase"><div class="tag">Fase 2</div><div class="d"><strong>Vertical e-commerce BR (semanas 5–12)</strong><span>Opção C: agentes Criador, Atendimento e Precificador com integrações reais.</span></div></div>
-  <div class="phase"><div class="tag">Fase 3</div><div class="d"><strong>Expansão (semana 13+)</strong><span>Fiscal, Logística, Ads e marketplace de skills.</span></div></div>
+  <div class="phase"><div class="tag">Fase 0</div><div class="d"><strong>Fundaçêo (semana 1)</strong><span>Monorepo, CI, Supabase, observabilidade.</span></div></div>
+  <div class="phase"><div class="tag">Fase 1</div><div class="d"><strong>UX + orquestrador genérico (semanas 2–4)</strong><span>Opçêo D: UI de chat/timeline com squad simulado.</span></div></div>
+  <div class="phase"><div class="tag">Fase 2</div><div class="d"><strong>Vertical e-commerce BR (semanas 5–12)</strong><span>Opçêo C: agentes Criador, Atendimento e Precificador com integrações reais.</span></div></div>
+  <div class="phase"><div class="tag">Fase 3</div><div class="d"><strong>Expansêo (semana 13+)</strong><span>Fiscal, Logística, Ads e marketplace de skills.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Next.js 15</div><div class="pill">FastAPI</div><div class="pill">LangGraph</div><div class="pill">Fase de planejamento</div>
-    <p style="margin-top:18px">Occio Agentes · plataforma de orquestração de agentes de IA para PMEs brasileiras, inspirada no Accio Work (referência, sem afiliação) ·
+    <p style="margin-top:18px">Occio Agentes · plataforma de orquestraçêo de agentes de IA para PMEs brasileiras, inspirada no Accio Work (referência, sem afiliaçêo) ·
       <a href="https://github.com/inematds/occio-agentes">inematds/occio-agentes</a> ·
       <a href="https://inema.club">INEMA.CLUB</a></p>
   </div>

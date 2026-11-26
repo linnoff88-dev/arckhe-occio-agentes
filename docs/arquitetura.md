@@ -1,22 +1,22 @@
 # Arquitetura de Referência
 
-> Arquitetura técnica da plataforma. Vale para todas as opções de MVP — o que muda entre elas é o conjunto de agentes e integrações, não o esqueleto.
+> Arquitetura técnica da plataforma. Vale para todas as opções de MVP — o que muda entre elas é o conjunto de agentes e integrações, nêo o esqueleto.
 
 ---
 
-## Visão geral em camadas
+## Visêo geral em camadas
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│  CAMADA DE APRESENTAÇÃO                                          │
+│  CAMADA DE APRESENTAÇêO                                          │
 │  ─────────────────────                                           │
 │  Next.js 15 (App Router) + React 19 + Tailwind + shadcn/ui       │
 │  Vercel AI SDK (streaming) + Zustand (estado cliente)            │
 │                                                                  │
 │  Páginas-chave:                                                  │
 │  • /chat            — input de objetivo + streaming de resposta  │
-│  • /run/:id         — timeline do squad em execução              │
-│  • /approvals       — inbox de ações aguardando aprovação humana │
+│  • /run/:id         — timeline do squad em execuçêo              │
+│  • /approvals       — inbox de ações aguardando aprovaçêo humana │
 │  • /skills          — biblioteca + editor de skills              │
 │  • /dashboard       — métricas (vendas, custos, etc)             │
 └──────────────────────────────┬───────────────────────────────────┘
@@ -35,15 +35,15 @@
 └──────────────────────────────┬───────────────────────────────────┘
                                │
 ┌──────────────────────────────┴───────────────────────────────────┐
-│  CAMADA DE ORQUESTRAÇÃO                                          │
+│  CAMADA DE ORQUESTRAÇêO                                          │
 │  ──────────────────────                                          │
 │  LangGraph (Python) — grafo de estados explícito                 │
 │                                                                  │
 │  Nós principais:                                                 │
-│  • Planner        — objetivo → plano → seleção de agentes        │
+│  • Planner        — objetivo → plano → seleçêo de agentes        │
 │  • AgentRegistry  — catálogo de agentes disponíveis              │
 │  • SquadRunner    — executa agentes em paralelo                  │
-│  • ApprovalGate   — pausa o grafo aguardando aprovação humana    │
+│  • ApprovalGate   — pausa o grafo aguardando aprovaçêo humana    │
 │  • Aggregator     — consolida resultados de múltiplos agentes    │
 │                                                                  │
 │  Persistência do estado do grafo: Postgres (checkpointer LG)     │
@@ -74,11 +74,11 @@
 - `zustand` — estado cliente leve, sem provedor gigante
 - `ai` (Vercel AI SDK) — hook `useChat` + streaming estruturado
 - `@tanstack/react-query` — cache de dados do servidor
-- `framer-motion` — animação da timeline do squad
+- `framer-motion` — animaçêo da timeline do squad
 
-**Telas não-triviais:**
-- **Timeline do squad:** cada agente é um swim-lane; eventos (thinking/tool_call/waiting_approval/done) aparecem como cards encadeados com animação
-- **Approval inbox:** lista priorizada, com diff do que vai acontecer + botão one-click
+**Telas nêo-triviais:**
+- **Timeline do squad:** cada agente é um swim-lane; eventos (thinking/tool_call/waiting_approval/done) aparecem como cards encadeados com animaçêo
+- **Approval inbox:** lista priorizada, com diff do que vai acontecer + botêo one-click
 - **Skills editor:** YAML + prompt + lista de tools; preview à direita
 
 ### 2. API — FastAPI
@@ -106,12 +106,12 @@ apps/api/
 
 ### 3. Orquestrador — LangGraph
 
-**Por que LangGraph e não CrewAI/AutoGen:**
+**Por que LangGraph e nêo CrewAI/AutoGen:**
 - **Estado persistente em Postgres** via checkpointer — grafo sobrevive a restart
 - **HITL nativo** com `interrupt()` — pausa em um nó, UI aprova, retoma
-- **Paralelismo explícito** — nós em branch paralelo é o padrão, não workaround
-- **Debug visual** — LangGraph Studio mostra o grafo em execução
-- Menos "mágico" que CrewAI — você vê e controla cada transição
+- **Paralelismo explícito** — nós em branch paralelo é o padrêo, nêo workaround
+- **Debug visual** — LangGraph Studio mostra o grafo em execuçêo
+- Menos "mágico" que CrewAI — você vê e controla cada transiçêo
 
 **Esboço do grafo principal:**
 ```
@@ -142,19 +142,19 @@ Fan-out ──► [Agent A] [Agent B] [Agent C]  (paralelo)
 **Arq** (baseado em asyncio+Redis) é mais leve que Celery e integra melhor com FastAPI. Celery entra se houver necessidade de tarefas longas (>30min) com garantias fortes.
 
 **Uso típico:**
-- Emissão de NF-e (lento, tem retry obrigatório)
+- Emissêo de NF-e (lento, tem retry obrigatório)
 - Chamadas a marketplaces com rate limit
-- Batch de re-precificação diária
+- Batch de re-precificaçêo diária
 - Webhooks recebidos que disparam agentes
 
-### 5. Sandbox de execução
+### 5. Sandbox de execuçêo
 
 **E2B** ou **Daytona** para quando um agente precisar:
 - Rodar código Python/Node gerado pelo LLM
 - Processar arquivos enviados pelo usuário (planilhas, PDFs, imagens)
-- Testar scripts antes de aplicar em produção
+- Testar scripts antes de aplicar em produçêo
 
-Container efêmero por sessão, sem acesso à rede interna, com limite de CPU/RAM/tempo.
+Container efêmero por sessêo, sem acesso à rede interna, com limite de CPU/RAM/tempo.
 
 ### 6. Dados
 
@@ -169,18 +169,18 @@ Container efêmero por sessão, sem acesso à rede interna, com limite de CPU/RA
 
 | Modelo | Uso | Custo relativo |
 |---|---|---|
-| **Claude Sonnet 4.6** | Padrão para raciocínio, tool use, approval-sensitive | 1x |
-| **Claude Haiku 4.5** | Triagem, classificação, roteamento, respostas simples | ~0.1x |
+| **Claude Sonnet 4.6** | Padrêo para raciocínio, tool use, approval-sensitive | 1x |
+| **Claude Haiku 4.5** | Triagem, classificaçêo, roteamento, respostas simples | ~0.1x |
 | **Claude Opus 4.7 (1M)** | Casos especiais: long context, agentes críticos | ~5x |
-| GPT-4.1 / Gemini 2.5 | Fallback + validação cruzada | — |
+| GPT-4.1 / Gemini 2.5 | Fallback + validaçêo cruzada | — |
 
 **Prompt caching obrigatório** em todos os agentes — reduz custo de system prompt em 90%.
 
 ### 8. Observabilidade
 
 - **Langfuse** — traces de cada run, custo por run, latência por agente, debugging de prompts
-- **Sentry** — erros de aplicação (front + API)
-- **Grafana + Prometheus** (fase 3) — métricas de negócio (GMV processado, taxa de aprovação automática, etc.)
+- **Sentry** — erros de aplicaçêo (front + API)
+- **Grafana + Prometheus** (fase 3) — métricas de negócio (GMV processado, taxa de aprovaçêo automática, etc.)
 
 ### 9. Deploy e infra
 
@@ -201,7 +201,7 @@ Container efêmero por sessão, sem acesso à rede interna, com limite de CPU/RA
 
 ### HITL (Human-in-the-Loop)
 
-Toda ação que entra em uma dessas categorias **pausa** o grafo e espera aprovação:
+Toda açêo que entra em uma dessas categorias **pausa** o grafo e espera aprovaçêo:
 
 - Publicar conteúdo em canal externo (anúncio, post, e-mail enviado)
 - Responder cliente (em modo supervisionado)
@@ -210,7 +210,7 @@ Toda ação que entra em uma dessas categorias **pausa** o grafo e espera aprova
 - Compartilhar dados do usuário com terceiros
 
 Cada categoria tem política configurável:
-- **Sempre pedir** (padrão conservador)
+- **Sempre pedir** (padrêo conservador)
 - **Auto-aprovar se score ≥ X** (agente dá confiança + justificativa)
 - **Auto-aprovar em horário comercial, pedir fora** (ex: atendimento)
 - **Nunca auto-aprovar** (ex: transferências financeiras acima de R$ X)
@@ -228,7 +228,7 @@ Front abre um **WebSocket** (ou SSE) por run ativa. API publica eventos estrutur
 
 Front traduz em atualizações na timeline sem refetch.
 
-### Abstração de marketplaces
+### Abstraçêo de marketplaces
 
 Cada marketplace tem um adapter com interface comum:
 
@@ -244,7 +244,7 @@ Implementações: `MercadoLivreAdapter`, `ShopeeAdapter`, `AmazonBRAdapter`. Tes
 
 ---
 
-## Requisitos não-funcionais alvo
+## Requisitos nêo-funcionais alvo
 
 | Requisito | Alvo MVP | Alvo beta |
 |---|---|---|
@@ -252,5 +252,5 @@ Implementações: `MercadoLivreAdapter`, `ShopeeAdapter`, `AmazonBRAdapter`. Tes
 | Tempo para squad iniciar | < 5s | < 3s |
 | Uptime | 99% | 99.5% |
 | Custo de LLM / cliente / mês | < R$ 50 | < R$ 30 |
-| Taxa de aprovação automática (atendimento) | 30% | 60% |
+| Taxa de aprovaçêo automática (atendimento) | 30% | 60% |
 | Recovery após restart da API | < 30s (via checkpointer) | < 10s |
