@@ -1,4 +1,4 @@
-[![arckhe-occio-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-occio-agentes/)
+[![arckhe-occio-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-occio-agentes/guia/)
 
 # Occio Agentes
 
